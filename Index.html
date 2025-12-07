@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Character Designer</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<h2>Character Designer</h2>
+
+<audio id="pop-sound" src="pop.mp3"></audio>
+
+<div id="preview-area">
+    <img id="skin" src="" class="layer skin">
+    <img id="eyes" src="" class="layer eyes">
+    <img id="base" src="base.png" class="layer body">
+    <img id="hair" src="" class="layer hair">
+    <img id="outfit" src="" class="layer clothes">
+</div>
+
+<div class="controls">
+
+    <h3>Skin</h3>
+    <button onclick="setSkin('skin/tan.png')">Tan</button>
+    <button onclick="setSkin('skin/wheat.png')">Wheat</button>
+    <button onclick="setSkin('skin/light.png')">Light</button>
+    <button onclick="setSkin('skin/pale.png')">Pale</button>
+
+    <h3>Hair</h3>
+    <button onclick="setHair('hair/blackcurl.png')">Black Curl</button>
+    <button onclick="setHair('hair/brownstraight.png')">Brown Straight</button>
+    <button onclick="setHair('hair/curlbr.png')">Curl BR</button>
+    <button onclick="setHair('hair/raccoon.png')">Raccoon</button>
+    <button onclick="setHair('hair/smallcurllight.png')">Small Curl Light</button>
+    <button onclick="setHair('hair/smallcurlbrown.png')">Small Curl Brown</button>
+    <button onclick="setHair('hair/hijab.png')">Hijab</button>
+
+    <h3>Eyes</h3>
+    <button onclick="setEyes('eyes/navy.png')">Navy</button>
+    <button onclick="setEyes('eyes/greeneyed.png')">Green Eyed</button>
+    <button onclick="setEyes('eyes/greenhighlights.png')">Green Highlights</button>
+    <button onclick="setEyes('eyes/browneyes.png')">Brown Eyes</button>
+    <button onclick="setEyes('eyes/chestnuteyes.png')">Chestnut Eyes</button>
+
+    <h3>Clothes</h3>
+    <button onclick="setOutfit('clothes/cuteoutfit1.png')">Cute Outfit 1</button>
+    <button onclick="setOutfit('clothes/cuteoutfit2.png')">Cute Outfit 2</button>
+    <button onclick="setOutfit('clothes/Hamiltonfit.png')">Hamilton Outfit</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
